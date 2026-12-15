@@ -1,0 +1,7 @@
+{
+  "service": "status-feed",
+  "endpoints": [
+    {"name": "auth", "active": true},
+    {"name": "legacy-soap", "active": false}
+  ]
+}
